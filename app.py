@@ -10,7 +10,7 @@ app.config['MYSQL_PASSWORD'] = 'SUjw6SO$av8cq4Eh'
 app.config['MYSQL_HOST'] = 'test-fl-server2-server.mysql.database.azure.com'#'localhost'
 app.config['MYSQL_DB'] = 'bookingplatform'
 
-app.config['MYSQL_SSL_DISABLED'] = True
+app.config['MYSQL_SSL_DISABLED'] = False
 
 app.mysql = mysql
 
