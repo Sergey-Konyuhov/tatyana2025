@@ -5,9 +5,9 @@ from auth.route import user_bp, select_bp, api_bp
 app = Flask(__name__)
 mysql = MySQL(app)
 
-app.config['MYSQL_USER'] = 'root'
-app.config['MYSQL_PASSWORD'] = 'masterkey'
-app.config['MYSQL_HOST'] = 'localhost'
+app.config['MYSQL_USER'] = 'tzrvuuwwta'#'root'
+app.config['MYSQL_PASSWORD'] = 'SUjw6SO$av8cq4Eh'
+app.config['MYSQL_HOST'] = 'test-fl-server2-server.mysql.database.azure.com'#'localhost'
 app.config['MYSQL_DB'] = 'bookingplatform'
 
 app.config['MYSQL_SSL_DISABLED'] = True
